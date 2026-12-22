@@ -32,6 +32,19 @@ See a full before and after in [examples/safety-training-report.md](examples/saf
 
 [User story and AC writer](https://github.com/rosie-ndo/user-story-ac-writer). Use this skill to find the need, then that one to write the stories.
 
+## Decisions I made
+
+- **No solutions until the problem is agreed.** Most requests arrive as a solution. Designing too early is the most common reason a build misses the real need.
+- **Three to five questions per round.** A long questionnaire gets short answers. A few good questions get real ones.
+- **Stop asking why at a business outcome or a rule.** Asking why forever annoys people. Three or four levels is usually enough.
+- **"Change the process, not the system" is always an option.** Sometimes the best answer is not to build anything.
+
+## Limits
+
+- It is only as good as the answers it gets. If the person answering does not know, it records an open question rather than guessing.
+- It does not replace talking to the people affected. Use "Prepare me" mode to get ready for that conversation.
+- It does not write requirements or designs. Hand its summary to the [User story and AC writer](https://github.com/rosie-ndo/user-story-ac-writer) for that.
+
 ## Install
 
 ### Claude Code
