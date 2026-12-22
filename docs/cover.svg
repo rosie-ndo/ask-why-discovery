@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Ask why discovery: find the need behind the request">
+  <rect width="1280" height="420" fill="#14213d"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="80" y="110" fill="#ffffff" font-size="52" font-weight="700">Ask why discovery</text>
+    <text x="80" y="160" fill="#c9d3e6" font-size="26">A Claude skill that finds the need behind the request</text>
+
+    <rect x="80" y="210" width="330" height="150" rx="14" fill="#22325a"/>
+    <text x="108" y="252" fill="#9fb0cf" font-size="20">They asked for</text>
+    <text x="108" y="300" fill="#ffffff" font-size="24" font-style="italic">"A report of who</text>
+    <text x="108" y="334" fill="#ffffff" font-size="24" font-style="italic">isn't trained"</text>
+
+    <g fill="#fca311" font-size="30" font-weight="700">
+      <text x="450" y="270">why?</text>
+      <text x="470" y="315">why?</text>
+      <text x="490" y="360">why?</text>
+    </g>
+
+    <rect x="640" y="210" width="560" height="150" rx="14" fill="#ffffff"/>
+    <text x="668" y="252" fill="#14213d" font-size="20" font-weight="700">They actually need</text>
+    <text x="668" y="296" fill="#14213d" font-size="22">One reliable training record, and a</text>
+    <text x="668" y="330" fill="#14213d" font-size="22">warning before training runs out</text>
+  </g>
+</svg>
